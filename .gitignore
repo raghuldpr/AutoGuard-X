@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+src/client/generated/
+worker-configuration.d.ts
+
+# Local Cloudflare state and environment settings
+.wrangler/
+wrangler.release.jsonc
+.dev.vars*
+!.dev.vars.example
+.env*
+
+# Local logs and OS metadata
+pnpm-debug.log*
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local project references and the public README screenshot
+/Docs/*
+!/Docs/assets/
+/Docs/assets/*
+!/Docs/assets/autoguard-x-home.jpg
+/UI Reference.png
+/08-CAPSTONE-OVERRIDES.md

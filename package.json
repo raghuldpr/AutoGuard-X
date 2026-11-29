@@ -1,0 +1,46 @@
+{
+  "name": "autoguard-x",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node scripts/generate-featured.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/generate-featured.mjs && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "node scripts/generate-featured.mjs && wrangler types && tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "test:auth": "node --test tests/auth.integration.mjs",
+    "test:listings": "node --test tests/listings.integration.mjs",
+    "test:marketplace": "node --test tests/marketplace.integration.mjs",
+    "test:enquiries": "node --test tests/enquiries.integration.mjs",
+    "test:buyer-tools": "node --test tests/buyer-tools.integration.mjs",
+    "test:smoke": "node scripts/smoke.mjs",
+    "test:rehearsal": "node scripts/rehearse.mjs",
+    "release:dry-run": "wrangler deploy --config wrangler.release.example.jsonc --dry-run --outdir .wrangler/release-dry-run",
+    "db:migrate": "wrangler d1 migrations apply DB --local",
+    "db:seed": "node scripts/seed-local.mjs"
+  },
+  "dependencies": {
+    "hono": "^4.12.0",
+    "jose": "^6.2.18",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router": "^7.13.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.25.0",
+    "@tailwindcss/vite": "^4.2.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "tailwindcss": "^4.2.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.3.0",
+    "wrangler": "^4.65.0"
+  }
+}
