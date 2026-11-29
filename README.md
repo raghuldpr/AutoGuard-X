@@ -17,7 +17,7 @@ Autoguard X is a college capstone that demonstrates an India-focused used-car ma
 
 The live demo offers four fictional accounts under **Demo login**. Sign in as **Buyer** to open the [Aster Metro evidence report][evidence] or as **Admin** to see the [sample complaint][complaints].
 
-Evidence reports use deterministic rules and fictional asking prices. Vehicle records and seller claims are unverified. Payments are simulations.
+Evidence reports use deterministic rules and fictional asking prices. Vehicle records and seller claims are unverified. Listings and evidence reports link to official Parivahan checks for registration, pending challans, insurance, and pollution certificates. Payments are simulations.
 
 ## Run locally
 

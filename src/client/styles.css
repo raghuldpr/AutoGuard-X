@@ -407,6 +407,13 @@ main { flex: 1; }
 .price-estimate { gap: .3rem; }
 .evidence-findings { display: grid; gap: .75rem; width: 100%; }
 .evidence-findings li { border-bottom: 1px solid var(--color-border); padding-bottom: .65rem; }
+.listing-spec-grid.history-checks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 480px) { .listing-spec-grid.history-checks-grid { grid-template-columns: 1fr; } }
+.history-examples { border-top: 1px solid var(--color-border); padding-top: .75rem; }
+.history-examples summary { cursor: pointer; width: fit-content; padding-block: .35rem; color: var(--color-primary); }
+.history-examples p { margin-top: .5rem; }
+.history-examples ul { list-style: disc; padding-inline-start: 1.25rem; margin-top: .5rem; }
+.history-examples li + li { margin-top: .35rem; }
 .evidence-findings p { margin-top: .35rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .review-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; gap: 1rem; }
 .review-layout .listing-panel:only-child { grid-column: 1 / -1; }

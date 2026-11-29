@@ -7,6 +7,7 @@ import { ContactSeller } from '../enquiries/ContactSeller';
 import { CompareLink, ListingShortlist } from '../buyer/Shortlist';
 import { BuyerEvidence } from '../buyer/EvidenceTools';
 import { ListingTransactions } from '../transactions/ListingActions';
+import { VehicleHistoryChecks } from '../../components/VehicleHistoryChecks';
 
 const date = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
 
@@ -96,6 +97,7 @@ export function VehicleDetail() {
           <h2>Seller claims and records</h2>
           <SellerClaims fields={listing} />
         </section>
+        <VehicleHistoryChecks />
         <BuyerEvidence key={listing.id} id={listing.id} energy={listing.fuelType} />
         <ListingTransactions key={listing.id} id={listing.id} />
       </>}

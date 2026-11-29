@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router';
 import type { OwnershipEstimate, PriceEstimate, ReportSummaryLabel } from '../../../shared/buyerTools';
+import { VehicleHistoryChecks } from '../../components/VehicleHistoryChecks';
 import { buyerApi } from '../../lib/api';
 import { authErrorMessage, useAuth } from '../auth/AuthContext';
 import { ListingHeading, ListingLoadState, priceLabel, useListingQuery } from '../listings/ListingViews';
@@ -78,6 +79,7 @@ export function EvidenceReportPage() {
           <p>{item.statement}</p>
         </li>)}</ul>
       </section>
+      <VehicleHistoryChecks />
     </> : <><ListingHeading title="Evidence report" />
       <ListingLoadState error={error} retry={reload} loadingLabel="Loading evidence…" />
       <Link className="text-link" to="/cars">Browse cars</Link></>}
